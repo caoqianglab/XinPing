@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),base=path.join(__dirname,'..');
+const read=n=>fs.readFileSync(path.join(base,'src',n),'utf8').replace(/^\uFEFF/,'');
+const engine=read('engine.js')+'\nif(typeof document==="undefined"){\n'+read('worker.js')+'\n}';
+const js=['calibration','data','contrast','components','charts','reports','parallels','views','io','app'].map(k=>read(k+'.js')).join('\n;\n');
+const plate=read('plate.svg').replace(/<\?xml.*?\?>/g,'');
+if(/<script|<foreignObject|\son\w+\s*=/i.test(plate)||/<\/script/i.test(js+engine))throw new Error('Invalid inline asset');
+const file=read('index.html').replace('/*CSS*/',()=>read('style.css')).replace('<!--PLATE-->',()=>plate).replace('/*ENGINE*/',()=>engine).replace('/*SCRIPT*/',()=>js);
+fs.writeFileSync(path.join(base,'XinPing.html'),file,'utf8');
+console.log('XinPing.html · '+Buffer.byteLength(file,'utf8')+' bytes');

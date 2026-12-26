@@ -1,0 +1,6 @@
+checks/
+node_modules/
+__pycache__/
+*.study.json
+*.tmp.*
+*.zip

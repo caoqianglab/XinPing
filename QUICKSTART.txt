@@ -1,0 +1,51 @@
+﻿XinPing 1.0.3
+Spatial measurements in annotated tissue sections
+
+Open the application
+
+Extract the Windows package and double-click XinPing.html in Chrome or
+Microsoft Edge. Start XinPing.cmd opens the page in the default browser.
+The application runs locally. Save your study before closing the tab.
+
+Read a section
+
+1. Choose Explore example to generate a simulated study. In the first
+   section, 33 of 81 CD8 T cells have at least one myeloid neighbor within
+   40 µm. These 33 source cells account for 63 directed contacts.
+2. Click a cell to inspect nearby populations. Use Draw to outline a region.
+   Both endpoints of a regional contact must fall inside or on the outline.
+3. Open Neighborhoods. Select a source row and neighbor column in the
+   matrix. Read the contact fraction at four distances.
+
+Import measurements
+
+Choose Import data and open a UTF-8 CSV or TSV file, or paste a table
+including its header. A blank template is available in templates/cells.csv.
+
+Each observation needs x, y and type. Supply a unique section identifier
+for each image and a stable subject identifier for each patient. Match the
+units to the coordinates. Pixel positions require a measured scale in µm
+per pixel. Choose Spatial capture spots for multicellular observations.
+Set the initial radius in µm, confirm the mapping and select Open tissue map.
+
+Compare patients
+
+In Parallels, assign reference, tumor and inflammatory tissue at one visit.
+In Contrasts, select the comparison axis and hold the other two axes fixed.
+Choose paired or independent subjects. The estimate is B minus A. Each
+person contributes one mean per level across their usable whole sections.
+
+In Replication, review the comparison and choose Fix plan before adding
+an external cohort. When both cohorts are already present, select Fix plan
+& reveal. Check the eligible subjects and uncertainty in each cohort.
+
+Keep the analysis
+
+Use Save & export, then Study file. Open study restores the downloaded
+.study.json file, including all observations and any held-out cohort.
+Store it securely. The Analysis package contains a printable methods.html
+report, measurement tables, settings and vector figures.
+
+Read docs/guide.md for a worked calculation and detailed instructions.
+The methods and numerical checks are described in docs/verification.md.
+
