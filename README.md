@@ -54,3 +54,11 @@ We fixed the discovery comparison before adding the 10 external patients. The ex
 | Compare tumor and inflammatory tissue | [Shared anatomical references](docs/parallels.md) |
 | Trace a contrast to individual patients | [Weighting and eligibility](docs/comparison.md) · [Export guide](docs/guide.md#save-and-share) |
 | Reproduce the calculations | [Data sources, marker definitions and verification](docs/verification.md) · [Version 1.0.3 and checksums](https://github.com/caoqianglab/XinPing/releases/tag/v1.0.3) |
+
+## License and citation
+
+XinPing is distributed under the [MIT License](LICENSE). Commercial use, modification and redistribution are permitted. Copies or substantial portions of the software must retain the copyright and permission notices. The public spatial datasets described in [Computational verification](docs/verification.md) retain their original terms.
+
+If you use XinPing in research, we welcome a citation to the version you used. Citation is voluntary. [Citation metadata](CITATION.cff) is available for reference managers.
+
+> caoqianglab. (2026). *XinPing* (Version 1.0.3) [Computer software]. GitHub. https://github.com/caoqianglab/XinPing/releases/tag/v1.0.3

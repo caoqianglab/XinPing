@@ -8,7 +8,7 @@ target=Path(sys.argv[1]).resolve()
 target.mkdir(parents=True,exist_ok=True)
 archive='XinPing-1.0.3-Windows.zip'
 def files():
-    for name in ('XinPing.html','Start XinPing.cmd','README.md','QUICKSTART.txt'):
+    for name in ('XinPing.html','Start XinPing.cmd','README.md','QUICKSTART.txt','LICENSE','CITATION.cff'):
         yield base/name
     for name in ('src','tests','tools','docs','templates'):
         for f in sorted((base/name).rglob('*')):
